@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798592220927",
+    "project_id": "azstore-59bf1",
+    "storage_bucket": "azstore-59bf1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798592220927:android:ee7c3fe9befe1c24a056ca",
+        "android_client_info": {
+          "package_name": "com.example.az_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrjvgoD1BMn22Wz5MiLx0FLrEy5e2Swvc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
